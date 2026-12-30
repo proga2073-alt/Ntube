@@ -1,0 +1,11 @@
+{
+  "name":"ntube",
+  "private":true,
+  "type":"module",
+  "scripts":{
+    "dev":"node scripts/dev.mjs",
+    "build":"node scripts/build.mjs",
+    "test":"node tests/api.test.mjs && node tests/ui.test.cjs"
+  },
+  "devDependencies":{"jsdom":"27.0.1"}
+}

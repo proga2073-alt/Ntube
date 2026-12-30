@@ -1,0 +1,16 @@
+dist/
+node_modules/
+.wrangler/
+.env
+.env.*
+.dev.vars
+.dev.vars.*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.db
+*.pem
+*.key
+*.log
+uploads/
+.DS_Store
